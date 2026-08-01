@@ -1,8 +1,1 @@
-const add = require('./index');
-
-if (add(2, 3) === 5) {
-    console.log("Test Passed");
-} else {
-    console.log("Test Failed");
-    process.exit(1);
-}
+throw new Error("Test Failed");
